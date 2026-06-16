@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberSec - Triagem de Incidentes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <h1>Incident Response - Painel de Triagem</h1>
+        
+        <!-- Imagem Temática -->
+        <div class="image-container">
+            <img src="imagens/mon.webp" alt="Cybersecurity Monitor">
+        </div>
+
+        <!-- Grid de Botões (2 colunas x 2 linhas) -->
+        <div class="grid-botoes">
+            <button class="btn btn-azul" onclick="statusSistema()">STATUS DO SISTEMA</button>
+            <button class="btn btn-verde" onclick="alertaLogs()">LOGS DE EVENTOS</button>
+            <button class="btn btn-laranja" onclick="codigoErro()">CÓDIGO DE FALHA</button>
+            <button class="btn btn-roxo" onclick="totalIPsBloqueados()">CONTADOR DE IPS</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

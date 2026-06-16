@@ -1,0 +1,75 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background-color: #0b0f19;
+    color: #e6edf3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    text-align: center;
+    background-color: #161b22;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #30363d;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+}
+
+h1 {
+    color: #58a6ff;
+    margin-bottom: 20px;
+    font-size: 22px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.image-container img {
+    width: 100%;
+    max-width: 500px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    border: 2px solid #30363d;
+}
+
+/* CONFIGURAÇÃO DO GRID: 2 colunas x 2 linhas */
+.grid-botoes {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 20px;
+    justify-items: center;
+}
+
+/* TAMANHO DOS BOTÕES: 200px (largura) x 60px (altura) */
+.btn {
+    width: 200px;
+    height: 60px;
+    border: none;
+    border-radius: 6px;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+/* EFEITO VISUAL: Aumentar 10% de tamanho (scale 1.1) */
+.btn:hover {
+    transform: scale(1.1);
+}
+
+/* CORES EXIGIDAS PELA ATIVIDADE */
+.btn-azul { background-color: #0056b3; }
+.btn-verde { background-color: #28a745; }
+.btn-laranja { background-color: #fd7e14; }
+.btn-roxo { background-color: #6f42c1; }
